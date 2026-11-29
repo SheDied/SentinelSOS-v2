@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SentinelSOS</string>
+    <string name="device_admin_label">SentinelSOS Anti-Theft Guard</string>
+    <string name="device_admin_description">Allows SentinelSOS to remotely lock this device upon theft trigger and prevent unauthorized uninstallation.</string>
+</resources>

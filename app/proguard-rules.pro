@@ -1,0 +1,3 @@
+-keep class com.project.sentinelsos.data.** { *; }
+-keep class com.project.sentinelsos.receiver.** { *; }
+-keep class com.project.sentinelsos.service.** { *; }
